@@ -1,0 +1,6 @@
+{
+  "name": "سُموّ | متجر نيترو وبوستات ديسكورد",
+  "description": "متجر سُموّ للخدمات الرقمية: نيترو قفت وبوستات سيرفر ديسكورد بتسليم آمن وموثوق وتقييمات عملاء حقيقية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
