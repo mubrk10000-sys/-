@@ -3,7 +3,7 @@ services:
     name: belo-store
     runtime: node
     plan: free
-    buildCommand: npm install && npm run build
+    buildCommand: npm install --include=dev && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_ENV
@@ -12,7 +12,3 @@ services:
         value: 22.14.0
       - key: SESSION_SECRET
         generateValue: true
-      - key: ADMIN_PASSCODE
-        sync: false
-      - key: OWNER_WEBHOOK_URL
-        sync: false
