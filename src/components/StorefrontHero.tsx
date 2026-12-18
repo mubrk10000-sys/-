@@ -103,7 +103,7 @@ export function StorefrontHero({ stats, onExplorePackages, onGoToTracker }: Stor
         </div>
         <div className="rounded-xl border border-white/8 bg-[#121216] px-5 py-4">
           <p className="text-xs text-[#A19E95]">بوابات الدفع المعتمدة</p>
-          <p className="mt-1 font-mono-num text-2xl font-semibold text-[#F5F3EE]">8 طرق</p>
+          <p className="mt-1 font-mono-num text-2xl font-semibold text-[#F5F3EE]">7 طرق</p>
         </div>
       </div>
     </section>

@@ -25,7 +25,7 @@ export const AUTHORITATIVE_PRODUCTS: Omit<ProductItem, 'stockCount'>[] = [
     nameAr: 'بكج 10 روابط نيترو برومو',
     subtitleAr: 'باقة كاملة تضم 10 روابط Discord Nitro شهرية مفحوصة ومستعدة للتسليم',
     durationLabel: '10 حبات · شهر لكل رابط',
-    priceSar: 2,
+    priceSar: 15,
     deliveryType: 'instant_promo',
     image: '/src/assets/images/product_nitro_luxury_1797486488679.jpg',
     highlights: [
@@ -187,14 +187,6 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
     accountHint: 'باي بال للحسابات الدولية',
     instructionsAr: 'أرسل المبلغ مع إرفاق رقم Transaction ID الخاص بعملية باي بال.',
     feeNoteAr: 'متاح عالمياً',
-  },
-  {
-    id: 'crypto_usdt',
-    nameAr: 'عملات رقمية (USDT / Binance Pay)',
-    groupAr: 'رقمي',
-    accountHint: 'شبكة TRC20 أو Binance Pay ID',
-    instructionsAr: 'أرسل القيمة المعادلة بـ USDT وأدخل TxID أو Binance Order ID للتحقق.',
-    feeNoteAr: 'تأكيد سريع',
   },
 ];
 

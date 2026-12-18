@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Building2, Check, Coins, Copy, CreditCard, Globe, Landmark, Smartphone, Wallet } from 'lucide-react';
+import { Building2, Check, Copy, CreditCard, Globe, Landmark, Smartphone, Wallet } from 'lucide-react';
 import type { PaymentMethod } from '../../shared/types';
 
 interface PaymentMethodsSectionProps {
@@ -19,8 +19,6 @@ function getMethodIcon(id: string) {
       return <Landmark className="h-5 w-5 text-[#D4AF37]" aria-hidden="true" />;
     case 'paypal':
       return <Globe className="h-5 w-5 text-[#D4AF37]" aria-hidden="true" />;
-    case 'crypto_usdt':
-      return <Coins className="h-5 w-5 text-[#D4AF37]" aria-hidden="true" />;
     default:
       return <Wallet className="h-5 w-5 text-[#D4AF37]" aria-hidden="true" />;
   }
